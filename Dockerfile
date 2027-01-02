@@ -1,6 +1,6 @@
 # Multi-stage Dockerfile - Docker内でビルドから実行まで対応
 # ビルドステージ
-FROM maven:3.10.0-eclipse-temurin-27 AS builder
+FROM maven:3.10.2-eclipse-temurin-27 AS builder
 
 WORKDIR /app
 
